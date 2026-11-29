@@ -1,0 +1,9 @@
+Package: com.myrepo.telegramtweak
+Name: Telegram Tweak
+Version: 0.1.0
+Architecture: iphoneos-arm
+Description: Рабочий каркас твика для Telegram: настройки в стиле Material You, приватность, диагностика и инструменты.
+Maintainer: Me <me@example.com>
+Author: Me <me@example.com>
+Section: Tweaks
+Depends: mobilesubstrate
